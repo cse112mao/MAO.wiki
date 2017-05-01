@@ -41,7 +41,7 @@
 *	Provide a sample of a response, either success or failure
 */
 
-Example using the above format
+## Example using the above format
 
 /**
 * Function Name: getUser
